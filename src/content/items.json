@@ -1,0 +1,685 @@
+[
+  {
+    "id": "video-world-models",
+    "title": "Video generation and visual world models",
+    "summary": "Studying physics plausibility in video generation and identity drift in long video generation.",
+    "category": "research",
+    "lab": "KAIST DAVIAN Lab",
+    "start": "2025-12",
+    "featured": true,
+    "role": "Undergraduate Researcher",
+    "organization": "DAVIAN Lab, KAIST",
+    "tags": [
+      "Video Generation",
+      "World Models",
+      "V-JEPA 2"
+    ],
+    "note": "Ongoing and unpublished. Details will be added after publication.",
+    "details": [
+      "Investigated physics-plausibility benchmarks and inference-time alignment methods that use latent world-model (V-JEPA 2) surprise as a physics reward, analyzing their evaluation protocols.",
+      "Studied identity drift in minute-long image-to-video generation with FramePack, working on a training-free feature-space method for reducing drift and surveying audio-driven long video models as extension targets."
+    ]
+  },
+  {
+    "id": "tabbridge",
+    "title": "TabBridge: Bridging Structure and Context for Accurate Table Reasoning",
+    "summary": "A two-stage framework that combines structural encoding and contextual reasoning for SQL-based table question answering.",
+    "category": "research",
+    "lab": "DGU MLLAB",
+    "start": "2025-07",
+    "end": "2025-11",
+    "featured": true,
+    "role": "Co-led the initial version",
+    "organization": "Machine Learning Laboratory, Dongguk University",
+    "tags": [
+      "LLM",
+      "Table Reasoning"
+    ],
+    "authorship": "non-author",
+    "venue": "SURGeLLM Workshop at ACL 2026",
+    "note": "Later published by collaborators (Jeongwoo Lee, Eunsoo Lee, Jihie Kim) at the SURGeLLM Workshop at ACL 2026, where it received the Best Paper Award. I co-led the initial version and am not an author of the published paper.",
+    "links": {
+      "paper": "https://aclanthology.org/2026.surgellm-1.14",
+      "code": "https://github.com/ybkim453/TabBridge"
+    },
+    "details": [
+      "Proposed sub-table extraction and defined the Table Specification (TabSpec), a text representation that preserves structural information via column and row analysis.",
+      "Implemented a reconstruction-based evaluation and feedback loop to verify and refine TabSpec fidelity and iteratively improve SQL generation.",
+      "The framework achieved 73.94% accuracy on WikiTableQuestions (+5.3 pp over the previous state of the art), with consistent gains across LLM backbones (GPT-3.5, LLaMA, Qwen, Gemma) on TabFact and FeTaQA."
+    ]
+  },
+  {
+    "id": "roomlog-ack-paper",
+    "title": "iPhone LiDAR Scan Reconstruction with Pose Refinement and Keyframe Texturing",
+    "summary": "A pipeline that turns raw iPhone LiDAR scans into textured meshes, with pose refinement against ARKit drift and keyframe-based texturing.",
+    "category": "paper",
+    "start": "2026-11",
+    "end": "2026-11",
+    "tags": [
+      "3D Vision",
+      "Reconstruction"
+    ],
+    "authorship": "first",
+    "venue": "Annual Conference of KIPS (ACK) 2026",
+    "details": [
+      "Proposed a reconstruction pipeline that turns raw iPhone LiDAR scans (RGB video, depth, confidence, pose, keyframes) into textured USDZ meshes through stream synchronization, flying-pixel filtering and TSDF fusion.",
+      "Designed a 4-DoF pose graph refinement that uses ICP only to verify loop closures, reducing wall cross-section occupancy by 9.0% by merging double surfaces caused by ARKit drift.",
+      "Selected texture keyframes by camera rotation during exposure and applied LiDAR-prompted depth super-resolution (PromptDA), lowering the unobserved face ratio from 22.4% to 17.9% and the plane residual RMS from 6.7 mm to 4.3 mm."
+    ],
+    "links": {
+      "paper": "https://drive.google.com/file/d/1lyQy5v2_f6j6QqRMmoRdwEfuCW28vYgx/view"
+    }
+  },
+  {
+    "id": "duaro-ack-paper",
+    "title": "Garment-Centric Grasp Point Selection and Closed-Loop Shirt Unfolding Using a Dual-Arm Robot",
+    "summary": "A training-free closed-loop method in which a dual-arm robot unfolds a shirt for inspection.",
+    "category": "paper",
+    "start": "2026-11",
+    "end": "2026-11",
+    "tags": [
+      "Robotics",
+      "Garment Manipulation"
+    ],
+    "authorship": "equal",
+    "venue": "Annual Conference of KIPS (ACK) 2026",
+    "details": [
+      "Proposed a training-free closed-loop method that estimates a garment-centric coordinate frame from FashionAI landmarks and SAM 3 masks to select grasp point pairs.",
+      "Designed a geometric scoring and path-checking scheme that approves grasp pairs, and a horizontal cross-section-based regrasp strategy that repeats unfolding and repositioning based on normalized projected area.",
+      "Achieved an 88.9% unfolding success rate on short-sleeve T-shirts with two OMX-F arms under a three-action budget, compared with 72.2% for a single attempt and 50.0% for direct shoulder grasping."
+    ],
+    "links": {
+      "paper": "https://drive.google.com/file/d/1RR92dHyMGkJw241TpjexY8LL3xwBKaWo/view"
+    }
+  },
+  {
+    "id": "llm-comparison-isis",
+    "title": "Comparative Insights into Open-source and Closed-source LLMs",
+    "summary": "A comparison of open-source and closed-source LLMs on table question answering, broken down by question type and table size.",
+    "category": "paper",
+    "start": "2025-07",
+    "end": "2025-07",
+    "featured": true,
+    "organization": "Machine Learning Laboratory, Dongguk University",
+    "tags": [
+      "LLM",
+      "Table Reasoning"
+    ],
+    "authorship": "second",
+    "venue": "International Conference on Intelligent Systems and Information Security (ISIS) 2025",
+    "details": [
+      "Compared closed-source and open-source LLMs on WikiTableQuestions under a unified Mix-SC methodology with Direct Prompting and Agent-based reasoning.",
+      "Stratified performance by question type (counting, calculation, extraction, position, comparison) and table size, revealing model-specific strengths and failure modes obscured by aggregate accuracy."
+    ],
+    "lab": "DGU MLLAB",
+    "links": {
+      "paper": "https://drive.google.com/file/d/1HYR-xVuUvjunaz0yCuBvWZmAv8sucC01/view"
+    }
+  },
+  {
+    "id": "chart-reasoning",
+    "title": "Prompt strategies for chart reasoning with vision LLMs",
+    "summary": "Least-to-Most and two-step prompting for chart-based reasoning with LLaMA Vision, plus a custom fine-tuning dataset.",
+    "category": "research",
+    "lab": "DGU MLLAB",
+    "start": "2025-01",
+    "end": "2025-04",
+    "role": "Undergraduate Researcher",
+    "organization": "Machine Learning Laboratory, Dongguk University",
+    "tags": [
+      "LLM",
+      "Chart Reasoning"
+    ],
+    "details": [
+      "Developed prompt strategies (Least-to-Most, two-step) for chart-based reasoning using LLaMA Vision.",
+      "Created a custom dataset for fine-tuning that improved performance on complex queries."
+    ]
+  },
+  {
+    "id": "duaro",
+    "title": "DUARO",
+    "summary": "A dual-arm robot system that automates returned-clothing inspection: unpacking, unfolding, AI inspection and sorting.",
+    "category": "project",
+    "context": [
+      "Competition"
+    ],
+    "start": "2026-02",
+    "end": "2026-10",
+    "featured": true,
+    "role": "AI & Robotics Lead",
+    "organization": "Hanium Dream-Up Project",
+    "tags": [
+      "Robotics",
+      "Imitation Learning",
+      "ROS 2"
+    ],
+    "awards": [
+      {
+        "date": "2026-11",
+        "title": "Hanium Dream-Up Contest, Creative Challenge Track, Silver Prize",
+        "short": "Silver Prize",
+        "by": "IITP President"
+      }
+    ],
+    "details": [
+      "Combined rule-based control (ROS 2, MoveIt 2) with imitation learning (Diffusion Policy, ACT) for package and garment manipulation.",
+      "Collected Leader-Follower teleoperation data, trained Diffusion Policy and ACT policies (LeRobot, Accelerate DDP), and deployed real-time inference from a remote GPU server to the ROS 2-controlled robot.",
+      "Implemented a vision-to-motion pipeline using CPN-based garment keypoint detection with SAM segmentation, homography calibration for pixel-to-world conversion, and MoveIt 2 trajectory execution.",
+      "Designed custom hardware in Fusion 360, including a parallel gripper, a 180° turntable and a two-tier worktable, and controlled the Z-axis lift and turntable from an RDK X5 board.",
+      "The shirt unfolding method was presented at ACK 2026 as \"Garment-Centric Grasp Point Selection and Closed-Loop Shirt Unfolding Using a Dual-Arm Robot\"."
+    ],
+    "links": {
+      "code": "https://github.com/DUARO-hanium"
+    }
+  },
+  {
+    "id": "roomlog",
+    "title": "RoomLog",
+    "summary": "An iOS service that scans rooms with iPhone LiDAR and records house defects in 3D.",
+    "category": "project",
+    "context": [
+      "Competition"
+    ],
+    "start": "2026-02",
+    "end": "2026-10",
+    "featured": true,
+    "role": "AI Lead",
+    "organization": "Hanium Dream-Up Project",
+    "tags": [
+      "3D Vision",
+      "VLM",
+      "iOS LiDAR"
+    ],
+    "awards": [
+      {
+        "date": "2026-11",
+        "title": "Hanium Dream-Up Contest, Creative Challenge Track, Bronze Prize",
+        "short": "Bronze Prize",
+        "by": "FKII President"
+      }
+    ],
+    "details": [
+      "Built 3D reconstruction using Open3D TSDF with LiDAR depth, RGB video and ARKit odometry.",
+      "Improved the reconstruction with ICP-verified loop closure and pose graph optimization for drift reduction, keyframe-based texture mapping (mvs-texturing), and LiDAR-prompted depth super-resolution.",
+      "Used GPT Vision and SAM 3 for defect detection, converting 2D masks to 3D coordinates with depth and odometry, and compared move-in and move-out defects by 3D centroid distance.",
+      "Built an asynchronous FastAPI server that processes requests in the background and returns results to the backend through a callback URL, deployed with Docker on AWS EC2 and S3 with CI/CD through GitHub Actions.",
+      "The reconstruction pipeline was presented at ACK 2026 as \"iPhone LiDAR Scan Reconstruction with Pose Refinement and Keyframe Texturing\"."
+    ],
+    "links": {
+      "code": "https://github.com/Hanium-Team404"
+    }
+  },
+  {
+    "id": "truead",
+    "title": "TRUEAD",
+    "category": "project",
+    "context": [
+      "Coursework"
+    ],
+    "start": "2026-09",
+    "end": "2026-12",
+    "role": "Team Leader & AI Lead",
+    "organization": "Dongguk University Capstone Design",
+    "awards": [
+      {
+        "date": "2026-12",
+        "title": "DGU Winter Capstone Design Presentation, Top Excellence Award",
+        "short": "Top Excellence Award",
+        "by": "DGU SW Education Institute"
+      }
+    ],
+    "summary": "A web service that extracts claims from social media health supplement ad videos and verifies each one against official Ministry of Food and Drug Safety (MFDS) data.",
+    "tags": [
+      "LLM Agents",
+      "VLM",
+      "Fact Verification"
+    ],
+    "links": {
+      "code": "https://github.com/CSID-DGU/2026-2-DSCD-NoMoreNaN-05"
+    },
+    "details": [
+      "Developed a service that returns a verdict with supporting evidence for each claim found in an ad video.",
+      "Built a two-branch claim extraction pipeline, with a visual branch (PaddleOCR-VL and a Qwen VLM) and an audio branch (Qwen3-ASR and gpt-oss), and merged overlapping claims by timestamp.",
+      "Implemented an Orchestrator-Worker agent that plans the checks needed for each claim and dispatches workers limited to five tools (calculator, NLI, product dictionary, ingredient alias lookup, law search)."
+    ]
+  },
+  {
+    "id": "stacking-robot",
+    "title": "RDK-X5-Based Load Adaptive Multiple-Tier Stacking Robot",
+    "category": "project",
+    "context": [
+      "Competition"
+    ],
+    "start": "2026-10",
+    "end": "2026-10",
+    "role": "AI & Robotics Lead",
+    "organization": "D-Robotics Innovation Contest",
+    "tags": [
+      "Robotics",
+      "Edge AI",
+      "MuJoCo"
+    ],
+    "awards": [
+      {
+        "date": "2026-12",
+        "title": "D-Robotics Innovation Competition, Prize Winner",
+        "short": "Prize Winner",
+        "by": "NTREX CEO"
+      }
+    ],
+    "summary": "A dual-arm robot on a self-designed vertical lift that classifies package load from a short test lift and chooses the shelf tier, carrying mode and speed, running entirely on an RDK X5 board.",
+    "details": [
+      "Integrated 13 motors, a BMI088 IMU and three cameras over CAN, and built a load classifier from motor load, current and PWM feedback with an IMU-based settling check before shelf entry.",
+      "Trained a 1D CNN Autoencoder on MuJoCo-generated time series for on-board anomaly detection and built a MuJoCo digital twin visualizing joint load, temperature and lift vibration.",
+      "Designed the rack-and-pinion lift in Fusion 360 and implemented stacking motions with MoveIt 2, reducing shoulder load by 22.7% and entry vibration by 54.2%."
+    ]
+  },
+  {
+    "id": "keti-robot-placement",
+    "title": "Robot Placement Suitability Evaluation System",
+    "summary": "A RAG-based prototype that recommends suitable robots per location from factory photos, space dimensions and automation requirements.",
+    "category": "project",
+    "context": [
+      "Commissioned"
+    ],
+    "start": "2026-06",
+    "end": "2026-07",
+    "role": "AI/LLM Engineer",
+    "organization": "Commissioned Project, KETI",
+    "tags": [
+      "VLM",
+      "RAG",
+      "Robotics"
+    ],
+    "details": [
+      "Built a VLM pipeline with an open-source Qwen model served on vLLM, converting multi-view factory images into structured spatial JSON and computing metrics such as free-space ratio, path width and obstacle density.",
+      "Constructed a robot spec database from UR, FANUC and ABB datasheets with KR-SBERT embeddings and Chroma, with Top-K retrieval and reranking via LangChain.",
+      "Designed grounded prompts that use retrieved specs as context to generate per-location robot recommendations and KPI improvement reports, running fully on local GPUs.",
+      "Delivered a Streamlit UI with Plotly placement visualization, packaged with Docker and GitHub CI for on-site deployment."
+    ]
+  },
+  {
+    "id": "rephoto",
+    "title": "Rephoto",
+    "summary": "An AI-based photo management service that generates image captions and extracts tags automatically to support image search.",
+    "category": "project",
+    "context": [
+      "Competition"
+    ],
+    "start": "2025-06",
+    "end": "2025-08",
+    "role": "AI Lead",
+    "organization": "Open Source Software Competition",
+    "tags": [
+      "VLM",
+      "Retrieval"
+    ],
+    "details": [
+      "Used the GPT API for image captioning and fine-tuned Qwen2.5-VL-7B to improve caption quality and tagging accuracy.",
+      "Designed a caption- and tag-based image retrieval system with Elasticsearch, supporting natural language queries through AI-generated metadata.",
+      "Built and deployed the AI pipeline with FastAPI, Docker and AWS EC2, applying CI/CD through GitHub Actions."
+    ],
+    "links": {
+      "code": "https://github.com/Grit-23"
+    }
+  },
+  {
+    "id": "vir",
+    "title": "VIR: Video Indexing & Retrieval",
+    "summary": "A video scene search system that finds specific scenes from text queries and returns their timestamps.",
+    "category": "project",
+    "context": [
+      "Competition"
+    ],
+    "start": "2025-07",
+    "end": "2025-07",
+    "role": "Team Leader",
+    "organization": "GRAFFITI 2025 AI Startup, ICISTS-KAIST",
+    "tags": [
+      "Video",
+      "Retrieval",
+      "Startup"
+    ],
+    "details": [
+      "Developed VIR, a video scene search system using the TwelveLabs API that finds specific scenes through text queries and retrieves their timestamps.",
+      "Built a React web application using the TwelveLabs dual-model API (Marengo 2.7 for visual, Pegasus 1.2 for audio) to support contextual video search.",
+      "Gained hands-on experience in product development with the startup LASKER, including competitive market analysis and go-to-market planning."
+    ]
+  },
+  {
+    "id": "mixup-datathon",
+    "title": "Korean grammar correction with RAG",
+    "summary": "A Korean grammar correction system using the Upstage Solar API, with prompts based on error pattern analysis and retrieval of similar examples.",
+    "category": "project",
+    "context": [
+      "Competition"
+    ],
+    "start": "2025-05",
+    "end": "2025-05",
+    "role": "Team Leader",
+    "organization": "2025 MixUP AI Datathon",
+    "tags": [
+      "LLM",
+      "RAG"
+    ],
+    "details": [
+      "Developed a Korean grammar correction system using the Upstage Solar API, with prompts based on error pattern analysis from the training data.",
+      "Built a database from training samples to implement RAG, allowing the model to reference similar examples for better corrections."
+    ]
+  },
+  {
+    "id": "acofood",
+    "title": "Acofood",
+    "summary": "A React-based campus meal ordering web platform, built at the Dongguk University Hackathon.",
+    "category": "project",
+    "context": [
+      "Competition"
+    ],
+    "start": "2024-11",
+    "end": "2024-11",
+    "role": "Frontend Lead",
+    "organization": "Dongguk University Hackathon",
+    "tags": [
+      "Web",
+      "React"
+    ],
+    "details": [
+      "Developed the React frontend of the campus meal ordering platform.",
+      "Deployed the application on AWS EC2 using NGINX and automated CI/CD pipelines through GitHub Actions."
+    ]
+  },
+  {
+    "id": "ai-care",
+    "title": "AI Care",
+    "summary": "An application for detecting at-risk children through regular self-diagnosis with a chatbot counseling system.",
+    "category": "project",
+    "start": "2024-08",
+    "end": "2024-09",
+    "role": "Team Leader & AI Lead",
+    "organization": "MOEL Work Experience Program",
+    "tags": [
+      "LLM",
+      "Chatbot"
+    ],
+    "details": [
+      "Designed an application for detecting at-risk children through regular self-diagnosis using a simple chatbot counseling system.",
+      "Built a filtered dataset from AIHub child counseling data, retaining only cases involving children potentially at risk of abuse.",
+      "Implemented multi-turn counseling flows with GPT-4o and LangChain, integrating personalized checklist data for adaptive dialogue and fine-tuning the model for empathetic, context-aware responses."
+    ]
+  },
+  {
+    "id": "cube-ai",
+    "title": "Cube AI",
+    "summary": "A web-based block coding platform for AI learning, where users design and train deep learning models by drag and drop.",
+    "category": "project",
+    "context": [
+      "Club",
+      "Competition"
+    ],
+    "club": "farm-system-4",
+    "start": "2025",
+    "end": "2025",
+    "role": "AI Lead",
+    "organization": "Farm System, Dongguk University SW Club",
+    "tags": [
+      "Web",
+      "LLM"
+    ],
+    "awards": [
+      {
+        "date": "2025-12",
+        "title": "DGU Open Source Project Competition, Excellence Award",
+        "short": "Excellence Award",
+        "by": "DGU SW Education Institute"
+      }
+    ],
+    "details": [
+      "Built a platform where users design and train deep learning models through drag-and-drop block coding.",
+      "Provided a CNN tutorial for MNIST classification.",
+      "Built an LLM-based assistant using the GPT API for model-building guidance and learning support."
+    ],
+    "links": {
+      "code": "https://github.com/DGU-Cube-AI"
+    }
+  },
+  {
+    "id": "maze-escape",
+    "title": "Autonomous Maze Escape System",
+    "summary": "A TurtleBot3 Burger that escapes mazes using an MLP that maps LiDAR readings to wheel velocities.",
+    "category": "project",
+    "context": [
+      "Club"
+    ],
+    "club": "prometheus",
+    "start": "2025",
+    "end": "2025",
+    "organization": "Prometheus, Inter-University Academic Club",
+    "tags": [
+      "Robotics"
+    ],
+    "details": [
+      "Collected 20,000 training samples in Webots simulation with a PID controller that navigated mazes while logging LiDAR readings paired with optimal wheel velocities.",
+      "Trained a two-hidden-layer MLP (100-50 neurons) to convert LiDAR data to motor commands.",
+      "Deployed the system to TurtleBot3 hardware using Docker and ROS 2 with automated CI/CD."
+    ],
+    "links": {
+      "code": "https://github.com/simulsimul"
+    }
+  },
+  {
+    "id": "gift-recommendation",
+    "title": "Gift Recommendation System based on a psychological test",
+    "summary": "A knowledge-graph recommender that matches gifts to psychological test responses.",
+    "category": "project",
+    "context": [
+      "Club"
+    ],
+    "club": "prometheus",
+    "start": "2025",
+    "end": "2025",
+    "organization": "Prometheus, Inter-University Academic Club",
+    "tags": [
+      "Recommendation"
+    ],
+    "details": [
+      "Crawled gift data from the KakaoTalk Gift platform and generated recommendation features using GPT-OSS.",
+      "Built a knowledge graph integrating gifts, psychology and concepts.",
+      "Trained a GraphSAGE model and vectorized test responses as user embeddings for Top-K recommendation."
+    ],
+    "links": {
+      "code": "https://github.com/SantaPick"
+    }
+  },
+  {
+    "id": "semantic-slam",
+    "title": "Semantic SLAM Map",
+    "summary": "A semantic 3D map built from iPhone LiDAR, camera and IMU data.",
+    "category": "project",
+    "context": [
+      "Club"
+    ],
+    "club": "prometheus",
+    "start": "2025",
+    "end": "2025",
+    "organization": "Prometheus, Inter-University Academic Club",
+    "tags": [
+      "3D Vision"
+    ],
+    "details": [
+      "Implemented a SLAM pipeline integrating LiDAR depth, RGB and IMU data with pose graph optimization for drift reduction.",
+      "Performed dense 3D reconstruction using TSDF and generated a continuous-sequence 3D map with point cloud and mesh.",
+      "Applied open-vocabulary semantic segmentation using vision-language embeddings, enabling class-free segmentation."
+    ],
+    "links": {
+      "code": "https://github.com/SLAM-Dunk-Prometheus"
+    }
+  },
+  {
+    "id": "farm-system-3",
+    "title": "Farm System 3th",
+    "summary": "Computer science academic club. Studied deep learning basics and generative models (GAN, VAE, DDPM).",
+    "category": "club",
+    "start": "2024-07",
+    "end": "2025-01",
+    "role": "Vice Leader of the AI Track",
+    "organization": "Dongguk University SW Club",
+    "details": [
+      "Deep learning basics: review and programming with \"Deep Learning from Scratch 1\".",
+      "GAN, VAE and DDPM: paper reading with \"Deep Learning from Scratch 5\"."
+    ]
+  },
+  {
+    "id": "farm-system-4",
+    "title": "Farm System 4th",
+    "summary": "Led the AI track: mentored beginners, studied computer vision and reinforcement learning.",
+    "category": "club",
+    "start": "2025-02",
+    "end": "2025-12",
+    "role": "Leader of the AI Track",
+    "organization": "Dongguk University SW Club",
+    "details": [
+      "Mentored a deep learning basics study for beginners.",
+      "Studied deep learning for computer vision (Stanford CS231n).",
+      "Studied reinforcement learning and developed a restaurant recommendation system that combines cosine similarity scores with PPO policy scores, updating the policy through real-time click rewards."
+    ]
+  },
+  {
+    "id": "prometheus",
+    "title": "Prometheus",
+    "summary": "Inter-university AI club. Studied multimodal models (CLIP, DALL-E, Stable Diffusion) and built three team projects.",
+    "category": "club",
+    "start": "2025-02",
+    "end": "2026-07",
+    "role": "Senior Track",
+    "organization": "Inter-University Academic Club",
+    "details": [
+      "Studied deep learning for multimodal models (CLIP, DALL-E, Stable Diffusion) through paper reading."
+    ]
+  },
+  {
+    "id": "python-instructor-sangjeong",
+    "title": "Instructor for Python Basic Programming",
+    "category": "teaching",
+    "start": "2024-04",
+    "end": "2024-04",
+    "organization": "Incheon Sang-Jeong High School, Coding Maker Club",
+    "summary": "Taught Python basic programming to high school students in the Coding Maker club."
+  },
+  {
+    "id": "exchange-student-supporter",
+    "title": "Exchange Student Supporter",
+    "category": "teaching",
+    "start": "2024-09",
+    "end": "2024-09",
+    "summary": "Provided English-based assistance to exchange students."
+  },
+  {
+    "id": "alpaco-mentor",
+    "title": "Mentor, Youth Digital Problem-Solving Project",
+    "category": "teaching",
+    "start": "2024-09",
+    "end": "2024-09",
+    "organization": "Alpaco",
+    "summary": "Mentored youth teams in a digital problem-solving project."
+  },
+  {
+    "id": "elice-mentor",
+    "title": "Mentor, Youth Digital Problem-Solving Project",
+    "category": "teaching",
+    "start": "2024-10",
+    "end": "2024-10",
+    "organization": "Elice",
+    "summary": "Mentored youth teams in a digital problem-solving project."
+  },
+  {
+    "id": "yangjae-instructor",
+    "title": "Instructor for Harness Engineering",
+    "category": "teaching",
+    "start": "2026-08",
+    "end": "2026-08",
+    "organization": "Yangjae High School, AI Basic Program",
+    "summary": "Taught harness engineering to high school students in the AI Basic Program.",
+    "links": {
+      "code": "https://github.com/ybkim453/AI-engineering"
+    }
+  },
+  {
+    "id": "azure-ai-900",
+    "title": "Microsoft Certified: Azure AI Fundamentals (AI-900)",
+    "category": "training",
+    "start": "2024-01",
+    "end": "2024-01",
+    "tags": [
+      "Certification"
+    ]
+  },
+  {
+    "id": "azure-az-900",
+    "title": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+    "category": "training",
+    "start": "2024-01",
+    "end": "2024-01",
+    "tags": [
+      "Certification"
+    ]
+  },
+  {
+    "id": "kt-aice-basic",
+    "title": "KT Certified: KT AICE Basic",
+    "category": "training",
+    "start": "2024-07",
+    "end": "2024-07",
+    "tags": [
+      "Certification"
+    ]
+  },
+  {
+    "id": "boostcourse-ds-projects",
+    "title": "Naver BoostCourse Coaching Study: Data Science Projects",
+    "category": "training",
+    "start": "2024-01",
+    "end": "2024-01"
+  },
+  {
+    "id": "lg-aimers-4",
+    "title": "LG Aimers 4th",
+    "category": "training",
+    "start": "2024-01",
+    "end": "2024-01"
+  },
+  {
+    "id": "skt-ai-curriculum",
+    "title": "SKT AI Curriculum",
+    "category": "training",
+    "start": "2024-01",
+    "end": "2024-01"
+  },
+  {
+    "id": "boostcourse-lets-ai",
+    "title": "Naver BoostCourse Coaching Study: Let's AI",
+    "category": "training",
+    "start": "2024-05",
+    "end": "2024-05"
+  },
+  {
+    "id": "lg-aimers-online",
+    "title": "LG Aimers: Online AI Practical Training",
+    "category": "training",
+    "start": "2024-05",
+    "end": "2024-05"
+  },
+  {
+    "id": "boostcourse-ds",
+    "title": "Naver BoostCourse Coaching Study: Data Science",
+    "category": "training",
+    "start": "2024-06",
+    "end": "2024-06"
+  },
+  {
+    "id": "sk-ai-data-academy",
+    "title": "SK AI Data Academy: Intermediate Course",
+    "category": "training",
+    "start": "2024-07",
+    "end": "2024-07"
+  }
+]

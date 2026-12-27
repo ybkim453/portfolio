@@ -1,0 +1,50 @@
+[
+  {
+    "id": "research",
+    "label": "Lab Research",
+    "plural": "Lab Research",
+    "color": "#1d5f8a",
+    "colorDark": "#60a5fa",
+    "description": "Research in labs, including work in progress."
+  },
+  {
+    "id": "paper",
+    "label": "Paper",
+    "plural": "Papers",
+    "color": "#7a4fa3",
+    "colorDark": "#c084fc",
+    "description": "Published papers I authored."
+  },
+  {
+    "id": "project",
+    "label": "Project",
+    "plural": "Projects",
+    "color": "#2f7a4f",
+    "colorDark": "#4ade80",
+    "description": "Things I built, alone or in a team."
+  },
+  {
+    "id": "club",
+    "label": "Club",
+    "plural": "Clubs",
+    "color": "#0f766e",
+    "colorDark": "#2dd4bf",
+    "description": "Academic clubs and what I did there."
+  },
+  {
+    "id": "teaching",
+    "label": "Teaching",
+    "plural": "Teaching & Volunteering",
+    "color": "#be185d",
+    "colorDark": "#f472b6",
+    "description": "Instructor, mentor and volunteer roles."
+  },
+  {
+    "id": "training",
+    "label": "Course",
+    "plural": "Courses & Certifications",
+    "color": "#64748b",
+    "colorDark": "#94a3b8",
+    "description": "External programs and certifications."
+  }
+]

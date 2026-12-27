@@ -1,0 +1,94 @@
+{
+  "theme": "c",
+  "name": "Yongbin Kim",
+  "role": "Undergraduate Researcher",
+  "headline": "I am an undergraduate researcher who enjoys learning new things. I aim to build robots that act on their own.",
+  "statement": "I started with large language models that reason over tables and charts, designing reasoning procedures for table question answering and prompt strategies for chart understanding. I now work on long video generation and visual world models, studying how latent representations lead to the final result and whether generated videos stay physically plausible.",
+  "photo": "/profile.jpg",
+  "links": {
+    "email": "kimyongbin6354@naver.com",
+    "phone": "+82 10-2228-6354",
+    "github": "https://github.com/ybkim453",
+    "scholar": "",
+    "linkedin": "https://www.linkedin.com/in/용빈-김-0360b1324/",
+    "cv": "/cv.pdf"
+  },
+  "interests": [
+    {
+      "label": "Model-wise",
+      "text": "Video generation models and world models that represent and predict the physical world."
+    },
+    {
+      "label": "Learning-wise",
+      "text": "What models learn in their latent representation, and how that understanding can influence their behavior at inference time."
+    },
+    {
+      "label": "Objective-wise",
+      "text": "Adaptable robots that can be sent to unknown places, including space, and make decisions and act on their own."
+    }
+  ],
+  "experience": [
+    {
+      "start": "2025-12",
+      "end": "",
+      "title": "Undergraduate Researcher",
+      "place": "DAVIAN Lab, KAIST",
+      "note": "Advisor: Jaegul Choo",
+      "url": "https://davian.kaist.ac.kr/"
+    },
+    {
+      "start": "2024-06",
+      "end": "2025-12",
+      "title": "Undergraduate Researcher",
+      "place": "Machine Learning Laboratory, Dongguk University",
+      "note": "Advisor: Jihie Kim",
+      "url": "https://www.ml.dongguk.edu/"
+    }
+  ],
+  "education": [
+    {
+      "start": "2023-03",
+      "end": "",
+      "title": "B.S. in Information and Communication Engineering",
+      "place": "Dongguk University",
+      "note": "Minor in Data Science Software"
+    }
+  ],
+  "otherAwards": [
+    {
+      "date": "2025-12",
+      "title": "Commendation for Startup Idea Validation",
+      "by": "Korea Social Security Information Service President"
+    },
+    {
+      "date": "2025-09",
+      "title": "Work Experience Program (Internship Track), Excellence Award",
+      "by": "DGU SW Education Institute"
+    },
+    {
+      "date": "2025-02",
+      "title": "KICS Winter Idea Competition, Excellence Award",
+      "by": "KICS President"
+    },
+    {
+      "date": "2024-12",
+      "title": "DGU Dream PATH Mileage Contest, Encouragement Award",
+      "by": "DGU Dean of Student Affairs"
+    },
+    {
+      "date": "2024-06",
+      "title": "KICS Summer Idea Competition, Encouragement Award",
+      "by": "KICS President"
+    },
+    {
+      "date": "2024-01",
+      "title": "DGU Semester Honors, Dean's List, Fall 2023",
+      "by": "Dean of Academic Affairs"
+    },
+    {
+      "date": "2021-11",
+      "title": "Incheon Youth Academic Festival, Gold Prize",
+      "by": "Incheon Metropolitan Superintendent of Education"
+    }
+  ]
+}
